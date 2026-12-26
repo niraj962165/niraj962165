@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <meta name="description" content="Niraj Maurya, MCA student and aspiring developer. Explore my skills and projects.">
+  <title>Niraj Maurya | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header wrap">
+    <a class="brand" href="#home" aria-label="Niraj home"><span>NM</span> Niraj Maurya</a>
+    <button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> MCA STUDENT · ASPIRING DEVELOPER</p>
+        <h1>Hi, I'm <span>Niraj.</span></h1>
+        <p class="lead">I build, learn and explore the world of software.</p>
+        <p class="sub">Welcome to my personal portfolio. Discover my projects, skills and journey in development.</p>
+        <div class="actions"><a class="primary" href="#projects">Explore projects <span>↗</span></a><a class="secondary" href="https://github.com/niraj962165" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Animated illustration of a developer workspace">
+        <svg viewBox="0 0 520 440" role="img" aria-label="Laptop with colorful code, floating symbols and orbiting lights">
+          <defs>
+            <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#252d58"/><stop offset="1" stop-color="#10172d"/></linearGradient>
+            <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#af91ff"/><stop offset="1" stop-color="#55e6d2"/></linearGradient>
+            <radialGradient id="glow"><stop stop-color="#7354cf" stop-opacity=".55"/><stop offset="1" stop-color="#7354cf" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="260" cy="214" r="206" fill="url(#glow)"/>
+          <g class="orbit" fill="none" stroke="#a18cf3" stroke-opacity=".35"><ellipse cx="260" cy="214" rx="224" ry="105" transform="rotate(-25 260 214)"/><ellipse cx="260" cy="214" rx="207" ry="143" transform="rotate(36 260 214)"/></g>
+          <g class="satellite"><circle cx="66" cy="134" r="6" fill="#60efdb"/><circle cx="66" cy="134" r="12" fill="#60efdb" opacity=".15"/></g>
+          <g class="laptop">
+            <rect x="100" y="105" width="320" height="211" rx="15" fill="url(#edge)"/>
+            <rect x="105" y="110" width="310" height="201" rx="11" fill="#11172b"/>
+            <rect x="115" y="122" width="290" height="174" rx="5" fill="url(#screen)"/>
+            <path d="M115 145H405" stroke="#596084" stroke-opacity=".6"/>
+            <g fill="#fa86a4"><circle cx="127" cy="134" r="3"/></g><circle cx="138" cy="134" r="3" fill="#f8c979"/><circle cx="149" cy="134" r="3" fill="#60e2ce"/>
+            <g stroke-linecap="round" stroke-width="5">
+              <path d="M134 163h22 M134 180h22 M134 197h22 M134 214h22 M134 231h22 M134 248h22 M134 265h22" stroke="#596383"/>
+              <path d="M171 163h35 M184 197h45 M171 248h33" stroke="#ad8cff"/>
+              <path d="M215 163h70 M240 197h67 M215 248h76" stroke="#63e3d0"/>
+              <path d="M184 180h85 M184 214h70 M184 231h99 M171 265h58" stroke="#eab88e"/>
+            </g>
+            <path d="M100 312h320l29 19q3 8-12 10H83q-15-2-12-10z" fill="#7781ae"/>
+            <path d="M220 313h80l8 10h-96z" fill="#404969"/>
+            <path d="M73 333h374q-2 10-17 10H90q-14 0-17-10" fill="#414966"/>
+          </g>
+          <g class="float-symbol"><rect x="39" y="218" width="64" height="47" rx="12" fill="#2f2852" stroke="#ac8dff"/><text x="71" y="248" text-anchor="middle" fill="#c9b8ff" font-size="22" font-family="monospace">&lt;/&gt;</text></g>
+          <g class="float-symbol second"><rect x="408" y="61" width="64" height="47" rx="12" fill="#193d42" stroke="#61e3d0"/><text x="440" y="92" text-anchor="middle" fill="#72f1d9" font-size="25" font-family="monospace">✦</text></g>
+        </svg>
+      </div>
+    </section>
+    <section class="section wrap" id="about" data-reveal>
+      <p class="label">01 / ABOUT ME</p><h2>Curious mind, <span>practical mindset.</span></h2>
+      <p class="body-copy">I'm Niraj Maurya, an MCA student with a BCA background. I'm interested in software development, web technologies and data analytics. I enjoy learning through coursework and hands-on projects.</p>
+    </section>
+    <section class="section wrap" id="skills" data-reveal>
+      <p class="label">02 / TOOLKIT</p><h2>Skills I'm <span>building.</span></h2>
+      <div class="skill-grid"><article><b>01</b><h3>Programming</h3><p>C · C++ · Python</p></article><article><b>02</b><h3>Web</h3><p>HTML · CSS · JavaScript</p></article><article><b>03</b><h3>Tools</h3><p>Git · GitHub · VS Code</p></article><article><b>04</b><h3>Analytics</h3><p>Python · Statistics · Pandas</p></article></div>
+    </section>
+    <section class="section wrap" id="projects" data-reveal>
+      <p class="label">03 / SELECTED WORK</p><h2>Projects & <span>practice.</span></h2>
+      <div class="project-grid">
+        <article class="card"><div class="art dashboard" aria-hidden="true"><div class="mock-window"><div class="mock-bar"></div><div class="chart"><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="card-copy"><p class="label">ACADEMIC PROJECT</p><h3>School Dashboard</h3><p>Exploring clear navigation and useful displays for school information.</p><span>HTML · CSS</span></div></article>
+        <article class="card"><div class="art terminal" aria-hidden="true"><div class="terminal-window"><i>● ● ●</i><strong>&gt;_</strong><i>██████ ▰▰</i></div></div><div class="card-copy"><p class="label">CONTINUOUS PRACTICE</p><h3>Problem Solving</h3><p>Small programs and algorithms to strengthen programming fundamentals.</p><span>C++ · Python</span></div></article>
+        <article class="card"><div class="art web" aria-hidden="true"><div class="web-window"><i></i><b></b><b></b></div></div><div class="card-copy"><p class="label">PERSONAL WEBSITE</p><h3>Developer Portfolio</h3><p>A responsive home for my learning journey and project work.</p><span>HTML · CSS · JavaScript</span></div></article>
+      </div>
+    </section>
+    <section class="contact" id="contact"><div class="wrap"><p class="label">04 / CONTACT</p><h2>Let's <span>connect.</span></h2><p>Interested in collaborating or sharing ideas? Find me on GitHub.</p><a class="primary" href="https://github.com/niraj962165" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a></div></section>
+  </main>
+  <footer class="wrap">© <span id="year"></span> Niraj Maurya <a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
