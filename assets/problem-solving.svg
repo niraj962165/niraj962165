@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+<title id="title">Programming terminal illustration</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#123743"/><stop offset="1" stop-color="#286457"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#bca3ff"/><stop offset="1" stop-color="#65e5d0"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+</defs>
+<style>.float{animation:float 5s ease-in-out infinite;transform-origin:center}.blink{animation:blink 1.4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.float,.blink{animation:none}}</style>
+<rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#grid)"/>
+<ellipse cx="320" cy="319" rx="220" ry="15" fill="#101326" opacity=".28"/>
+<g class="float">
+<rect x="91" y="43" width="458" height="266" rx="15" fill="url(#edge)"/><rect x="95" y="47" width="450" height="258" rx="12" fill="#151d32"/>
+<path d="M95 77h450" stroke="#414b68"/><circle cx="111" cy="62" r="4" fill="#f38eab"/><circle cx="124" cy="62" r="4" fill="#f1c27d"/><circle cx="137" cy="62" r="4" fill="#65e5d0"/>
+<g font-family="monospace" font-size="17"><text x="119" y="112" fill="#65e5d0">❯</text><text x="143" y="112" fill="#d2c3ff">practice.py</text><text x="119" y="148" fill="#ad91ff">def</text><text x="160" y="148" fill="#65e5d0">solve(problem):</text><text x="143" y="177" fill="#e6ba91">steps = plan(problem)</text><text x="143" y="206" fill="#ad91ff">return</text><text x="211" y="206" fill="#c3cce2">run(steps)</text><text x="119" y="263" fill="#65e5d0">❯</text></g>
+<rect class="blink" x="144" y="248" width="10" height="19" rx="2" fill="#65e5d0"/>
+</g>
+</svg>

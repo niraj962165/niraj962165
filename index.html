@@ -14,7 +14,7 @@
   <header class="header wrap">
     <a class="brand" href="#home" aria-label="Niraj home"><span>NM</span> Niraj Maurya</a>
     <button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button>
-    <nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a></nav>
   </header>
   <main>
     <section class="hero wrap" id="home">
@@ -57,22 +57,63 @@
       </div>
     </section>
     <section class="section wrap" id="about" data-reveal>
-      <p class="label">01 / ABOUT ME</p><h2>Curious mind, <span>practical mindset.</span></h2>
-      <p class="body-copy">I'm Niraj Maurya, an MCA student with a BCA background. I'm interested in software development, web technologies and data analytics. I enjoy learning through coursework and hands-on projects.</p>
+      <p class="label">01 / ABOUT ME</p>
+      <h2>Curious mind, <span>practical mindset.</span></h2>
+      <div class="about-layout">
+        <div>
+          <p class="body-copy">I'm Niraj Maurya, an MCA student with a BCA background. I enjoy learning how software works and turning concepts into small, useful projects.</p>
+          <p class="body-copy">My interests span web development, programming and data analytics. I like breaking problems into steps, trying an approach and refining it as I learn.</p>
+        </div>
+        <aside class="info-panel" aria-label="Education and interests">
+          <p class="label">AT A GLANCE</p>
+          <dl><div><dt>Education</dt><dd>MCA student</dd></div><div><dt>Background</dt><dd>Bachelor of Computer Applications</dd></div><div><dt>Focus</dt><dd>Development and analytics</dd></div></dl>
+        </aside>
+      </div>
     </section>
     <section class="section wrap" id="skills" data-reveal>
       <p class="label">02 / TOOLKIT</p><h2>Skills I'm <span>building.</span></h2>
-      <div class="skill-grid"><article><b>01</b><h3>Programming</h3><p>C · C++ · Python</p></article><article><b>02</b><h3>Web</h3><p>HTML · CSS · JavaScript</p></article><article><b>03</b><h3>Tools</h3><p>Git · GitHub · VS Code</p></article><article><b>04</b><h3>Analytics</h3><p>Python · Statistics · Pandas</p></article></div>
+      <p class="section-intro">A growing toolkit shaped by coursework, practice and personal projects.</p>
+      <div class="skill-grid">
+        <article><b>01 / CODE</b><h3>Programming</h3><p>C · C++ · Python</p><p class="skill-detail">Practising logic, functions and basic algorithms through small programs.</p></article>
+        <article><b>02 / WEB</b><h3>Web development</h3><p>HTML · CSS · JavaScript</p><p class="skill-detail">Building responsive layouts, styling interfaces and adding interactions.</p></article>
+        <article><b>03 / TOOLS</b><h3>Developer tools</h3><p>Git · GitHub · VS Code</p><p class="skill-detail">Organising code, tracking changes and sharing work in repositories.</p></article>
+        <article><b>04 / DATA</b><h3>Analytics</h3><p>Python · Statistics · Pandas</p><p class="skill-detail">Exploring data cleaning, summaries and ways to present findings.</p></article>
+      </div>
     </section>
     <section class="section wrap" id="projects" data-reveal>
       <p class="label">03 / SELECTED WORK</p><h2>Projects & <span>practice.</span></h2>
+      <p class="section-intro">Examples of what I'm exploring. Expand each card to see its goals and learning focus.</p>
       <div class="project-grid">
-        <article class="card"><div class="art dashboard" aria-hidden="true"><div class="mock-window"><div class="mock-bar"></div><div class="chart"><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="card-copy"><p class="label">ACADEMIC PROJECT</p><h3>School Dashboard</h3><p>Exploring clear navigation and useful displays for school information.</p><span>HTML · CSS</span></div></article>
-        <article class="card"><div class="art terminal" aria-hidden="true"><div class="terminal-window"><i>● ● ●</i><strong>&gt;_</strong><i>██████ ▰▰</i></div></div><div class="card-copy"><p class="label">CONTINUOUS PRACTICE</p><h3>Problem Solving</h3><p>Small programs and algorithms to strengthen programming fundamentals.</p><span>C++ · Python</span></div></article>
-        <article class="card"><div class="art web" aria-hidden="true"><div class="web-window"><i></i><b></b><b></b></div></div><div class="card-copy"><p class="label">PERSONAL WEBSITE</p><h3>Developer Portfolio</h3><p>A responsive home for my learning journey and project work.</p><span>HTML · CSS · JavaScript</span></div></article>
+        <article class="card">
+          <img class="project-art" src="assets/school-dashboard.svg" alt="Illustration of a school dashboard with charts and navigation" loading="lazy">
+          <div class="card-copy"><p class="label">ACADEMIC PROJECT</p><h3>School Dashboard</h3><p>A dashboard concept for organising school information in a clear interface.</p><span>HTML · CSS · System design</span>
+            <details><summary>Project details</summary><p>The focus is on readable navigation and useful displays for school information. I am exploring how sections and summary cards can help users find information quickly.</p><p><strong>Learning focus</strong> Layout planning, visual hierarchy and responsive design.</p></details>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-art" src="assets/problem-solving.svg" alt="Illustration of a terminal showing programming exercises" loading="lazy">
+          <div class="card-copy"><p class="label">CONTINUOUS PRACTICE</p><h3>Problem Solving</h3><p>Small programs and exercises to strengthen programming fundamentals.</p><span>C++ · Python · Algorithms</span>
+            <details><summary>Practice details</summary><p>I work through problems by identifying inputs, outlining steps and checking the result with sample cases.</p><p><strong>Learning focus</strong> Functions, loops, data structures and clear reasoning.</p></details>
+          </div>
+        </article>
+        <article class="card">
+          <img class="project-art" src="assets/portfolio-website.svg" alt="Illustration of a responsive portfolio on a desktop and phone" loading="lazy">
+          <div class="card-copy"><p class="label">PERSONAL WEBSITE</p><h3>Developer Portfolio</h3><p>A responsive home for my learning journey, skills and project work.</p><span>HTML · CSS · JavaScript</span>
+            <details><summary>Project details</summary><p>This site brings together project summaries, illustrated cards and a way to connect. It uses responsive layouts, scroll effects and keyboard accessible navigation.</p><p><strong>Learning focus</strong> Semantic HTML, responsive CSS and JavaScript interactions.</p><a href="https://github.com/niraj962165/niraj962165">View repository ↗</a></details>
+          </div>
+        </article>
       </div>
     </section>
-    <section class="contact" id="contact"><div class="wrap"><p class="label">04 / CONTACT</p><h2>Let's <span>connect.</span></h2><p>Interested in collaborating or sharing ideas? Find me on GitHub.</p><a class="primary" href="https://github.com/niraj962165" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a></div></section>
+    <section class="section wrap" id="roadmap" data-reveal>
+      <p class="label">04 / LEARNING ROADMAP</p><h2>What I'm <span>working toward.</span></h2>
+      <p class="section-intro">A flexible plan for the next stages of my development journey.</p>
+      <div class="roadmap">
+        <article><span class="step">01</span><div><p class="label">CURRENT FOCUS</p><h3>Strengthen the fundamentals</h3><p>Practise programming logic, write small programs and revisit core data structures.</p></div></article>
+        <article><span class="step">02</span><div><p class="label">NEXT STEPS</p><h3>Build more interactive websites</h3><p>Develop responsive interfaces and deepen JavaScript skills through practical projects.</p></div></article>
+        <article><span class="step">03</span><div><p class="label">FUTURE EXPLORATION</p><h3>Explore data analytics</h3><p>Work with small datasets, practise cleaning and summarising data, and communicate findings visually.</p></div></article>
+      </div>
+    </section>
+    <section class="contact" id="contact"><div class="wrap"><p class="label">05 / CONTACT</p><h2>Let's <span>connect.</span></h2><p>Interested in collaborating or sharing ideas? Find me on GitHub.</p><a class="primary" href="https://github.com/niraj962165" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a></div></section>
   </main>
   <footer class="wrap">© <span id="year"></span> Niraj Maurya <a href="#home">Back to top ↑</a></footer>
 </body>

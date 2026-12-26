@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+<title id="title">School dashboard illustration</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#292349"/><stop offset="1" stop-color="#424879"/></linearGradient>
+  <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#bca3ff"/><stop offset="1" stop-color="#65e5d0"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+</defs>
+<style>.float{animation:float 5s ease-in-out infinite;transform-origin:center}.blink{animation:blink 1.4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.float,.blink{animation:none}}</style>
+<rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#grid)"/>
+<ellipse cx="320" cy="319" rx="220" ry="15" fill="#101326" opacity=".28"/>
+<g class="float">
+<rect x="81" y="41" width="478" height="263" rx="14" fill="url(#edge)"/>
+<rect x="85" y="45" width="470" height="255" rx="11" fill="#171c35"/>
+<path d="M85 73h470" stroke="#3b4263"/>
+<circle cx="100" cy="59" r="4" fill="#f38eab"/><circle cx="113" cy="59" r="4" fill="#f1c27d"/><circle cx="126" cy="59" r="4" fill="#65e5d0"/>
+<rect x="98" y="85" width="91" height="202" rx="7" fill="#222943"/>
+<rect x="110" y="98" width="52" height="7" rx="3" fill="#ad91ff"/>
+<g stroke="#667198" stroke-width="5" stroke-linecap="round"><path d="M113 127h51 M113 146h43 M113 165h48 M113 184h38"/></g>
+<g fill="#28314f"><rect x="202" y="86" width="104" height="52" rx="7"/><rect x="315" y="86" width="104" height="52" rx="7"/><rect x="428" y="86" width="113" height="52" rx="7"/><rect x="202" y="148" width="339" height="139" rx="7"/></g>
+<g stroke-linecap="round" stroke-width="5"><path d="M214 100h40 M327 100h40 M440 100h40" stroke="#9cadd1"/><path d="M214 120h25 M327 120h25 M440 120h25" stroke="#65e5d0"/></g>
+<g fill="#ad91ff"><rect x="229" y="233" width="30" height="37" rx="4"/><rect x="285" y="210" width="30" height="60" rx="4"/><rect x="341" y="221" width="30" height="49" rx="4"/><rect x="397" y="185" width="30" height="85" rx="4"/><rect x="453" y="198" width="30" height="72" rx="4"/></g>
+<path d="M218 176h88" stroke="#7985aa" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
